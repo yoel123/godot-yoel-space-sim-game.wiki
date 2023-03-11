@@ -25,7 +25,7 @@ i went through the code line by line or as a conceptual explanation of whats goi
 
 most methods are used to "work" inside the gdscript/class, some work with other objects,like the weapon or bullet, some need the parent object like the hardpoint.
 
-[this is a link to the html documentation](an explanation of how each game object works conceptually)
+[this is a link to the html documentation](https://yoel123.github.io/godot-yoel-space-sim-game/)
 
 
 [an explanation of how each game object works conceptually](https://github.com/yoel123/godot-yoel-space-sim-game/wiki/explanation-of-how-each-game-object-works-conceptually)
