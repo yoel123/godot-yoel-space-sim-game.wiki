@@ -1,6 +1,8 @@
 an explanation of how each game object works conceptually
 --------------------------------------------------------
 
+[a video explaining most of it](https://www.youtube.com/watch?v=m5heoHE0sDU)
+
 in this page i will describe game objects and what they do or supposed todo:
 
 ### player:
