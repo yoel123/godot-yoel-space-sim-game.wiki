@@ -1,0 +1,1 @@
+[bullet.gd and take damage](https://www.youtube.com/watch?v=N0IaDzpN24g)
