@@ -27,6 +27,7 @@ most methods are used to "work" inside the gdscript/class, some work with other 
 
 [this is a link to the html documentation](https://yoel123.github.io/godot-yoel-space-sim-game/)
 
+[video-explanations-of-the-code-and-scenes](https://github.com/yoel123/godot-yoel-space-sim-game/wiki/video-explanations-of-the-code-and-scenes)
 
 [an explanation of how each game object works conceptually](https://github.com/yoel123/godot-yoel-space-sim-game/wiki/explanation-of-how-each-game-object-works-conceptually)
 
