@@ -31,7 +31,7 @@ maybe in the future, i will also use secondary weapons.
 
 move differently,in formation, or defend target (by staying close and attacking whoever attacks it), maybe avoidance tactics if its shields are down, maybe it will aim less well to simulate bad pilots (like miss on purpose, maybe one ship will give orders on which target to attack (determined by thier objective or attack the biggest threat etc).
 
-there are many possibilities for enemy/allay ai.
+there are many possibilities for enemy/ally ai.
 
 they can even use ww2 tactics like one enemy will be bait and its wingmen will attack its attacker while his bussy.
 
