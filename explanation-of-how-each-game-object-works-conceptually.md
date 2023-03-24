@@ -39,7 +39,7 @@ they can even use ww2 tactics like one enemy will be bait and its wingmen will a
 
 a general class/object ment to handle everything related to weapon logic.
 
-from fir rate management to aiming at target to ammo management to bullet types/secondary weapons spawn (like rockets).
+from fire rate management to aiming at target to ammo management to bullet types/secondary weapons spawn (like rockets).
 
 ### bullet:
 
