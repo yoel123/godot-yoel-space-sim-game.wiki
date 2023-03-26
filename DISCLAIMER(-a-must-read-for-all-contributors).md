@@ -4,6 +4,7 @@ there are a few things technical and legal that must be clarified (if you have a
 
 ## general contribution DISCLAIMER:
 * the "author" refers to me the creator and owner of this project.
+
 DISCLAIMER: This project is provided "as-is" and without warranty of any kind, express, implied or otherwise, including without limitation, any warranty of merchantability or fitness for a particular purpose. In no event shall the author be held liable for any damages arising from the use of this project.
 
 Contributors to this project do so under the understanding that they are not entitled to any compensation, monetary or otherwise, for their contributions. The author reserves the right to modify or discontinue this project at any time without notice.
